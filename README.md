@@ -128,7 +128,7 @@ Table 4's last two columns. "generated" is the recipe's output rounded to the pr
 
 ## Related reproductions
 
-- Related flagged paper (no reproduction repo yet on GitHub; a local draft repo, `PMC12316244-hospital-stay-regression`, is in its paper folder): Cengiz M. A., Şenel T., Kara M. Bayesian robust symmetric regression for medical data with heavy-tailed errors and censoring. *PLOS One* 2025; 20(8): e0329589, [doi:10.1371/journal.pone.0329589](https://doi.org/10.1371/journal.pone.0329589); shared authors Muhammed Kara, Mehmet Ali Cengiz and Talat Şenel (same affiliations: Ondokuz Mayıs University and Imam Mohammad Ibn Saud Islamic University). There too, a posterior-summary table including R&#770; and ESS columns was flagged as equal to NumPy's legacy generator, with seed 123.
+- Related flagged paper (no reproduction repo yet on GitHub; a local draft repo, `PLoSOne-2025-PMC12316244-10.1371--journal.pone.0329589-hospital-stay-regression`, is in its paper folder): Cengiz M. A., Şenel T., Kara M. Bayesian robust symmetric regression for medical data with heavy-tailed errors and censoring. *PLOS One* 2025; 20(8): e0329589, [doi:10.1371/journal.pone.0329589](https://doi.org/10.1371/journal.pone.0329589); shared authors Muhammed Kara, Mehmet Ali Cengiz and Talat Şenel (same affiliations: Ondokuz Mayıs University and Imam Mohammad Ibn Saud Islamic University). There too, a posterior-summary table including R&#770; and ESS columns was flagged as equal to NumPy's legacy generator, with seed 123.
 
 ## About this reproduction
 
